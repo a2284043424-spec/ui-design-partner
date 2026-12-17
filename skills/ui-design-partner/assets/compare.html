@@ -1,0 +1,147 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>One panel or several? · UI Design Partner</title>
+<style>
+  * { box-sizing: border-box }
+  :root { --ink:#203b35; --pine:#145948; --muted:#536560; --rule:#d9dfd9; --paper:#fffefa }
+  body { margin:0; background:#f5f4ee; color:var(--ink); font:16px/1.65 system-ui,sans-serif }
+  main { width:min(1080px,93%); margin:auto; padding:clamp(24px,7vw,90px) 0; display:grid; grid-template-columns: .85fr 1.15fr; gap:clamp(28px,6vw,85px); align-items:start }
+  h1,h2,p,fieldset { margin:0 }
+  .kicker { display:flex; align-items:center; gap:10px; font-size:14px; color:var(--pine); font-weight:600; letter-spacing:.08em }
+  .kicker::before { content:""; width:25px; height:2px; background:currentColor }
+  h1 { margin:14px 0; font-size:clamp(25px,3.5vw,39px); line-height:1.36; letter-spacing:-.025em; text-wrap:balance }
+  p,small { color:var(--muted) }
+  fieldset { min-width:0; border:0; padding:0; display:grid; gap:10px; margin:24px 0 14px }
+  label { display:flex; gap:12px; align-items:center; padding:14px 16px; border:1px solid #b7c4bd; border-radius:14px; cursor:pointer }
+  label:has(:checked) { background:#e5efe6; border-color:var(--pine); box-shadow:inset 0 0 0 1px var(--pine) }
+  input { flex:none; width:19px; height:19px; accent-color:var(--pine); margin:0 }
+  small { display:block; font-size:14px; margin-top:2px }
+  em { color:var(--pine); font-size:13px; margin-left:9px; font-style:normal; font-weight:600 }
+  #reason { font-size:15px }
+  .sheet { background:var(--paper); border-radius:23px; box-shadow:0 12px 40px #19322609; border:1px solid var(--rule); overflow:hidden }
+  header { padding:24px 6%; display:flex; align-items:center; justify-content:space-between; gap:12px; background:#194f43; color:#fffefa }
+  h2 { font-size:22px; letter-spacing:-.02em }
+  output { font-size:14px; white-space:nowrap }
+  .list { padding:0 6% }
+  .item+.item { border-top:1px solid var(--rule) }
+  button { appearance:none; border:0; font:inherit; color:inherit; background:transparent; cursor:pointer }
+  .item button { display:flex; align-items:center; width:100%; gap:15px; padding:19px 0; text-align:left }
+  .item button strong { display:block; font-size:17px }
+  button svg { width:58px; flex:none; border-radius:14px }
+  .item button::after { content:""; flex:none; width:9px; height:9px; margin:0 5px 4px auto; border:solid currentColor; border-width:0 1.8px 1.8px 0; transform:rotate(45deg) }
+  .item [aria-expanded=true]::after { transform:rotate(225deg); margin-top:7px }
+  .item p { font-size:15px; padding:0 0 19px 73px; margin-top:-5px }
+  footer { display:flex; align-items:baseline; justify-content:space-between; gap:8px; padding:9px 6%; font-size:14px; border-top:1px solid var(--rule) }
+  summary,footer button { color:var(--pine); cursor:pointer; padding:10px 0 }
+  summary { width:fit-content }
+  footer button { white-space:nowrap }
+  details p { max-width:20em; padding:0 0 10px }
+  :focus-visible { outline:3px solid #a44525; outline-offset:3px }
+  @media (max-width:820px) {
+    main { width:min(550px,92%); grid-template-columns:minmax(0,1fr); gap:20px }
+    fieldset { grid-template-columns:1fr 1fr; gap:8px; margin:16px 0 10px }
+    label { padding:12px; gap:8px; align-items:baseline }
+    label small { display:none }
+    input { align-self:center; width:16px; height:16px }
+    label em { display:block; margin:0 }
+    .item button { gap:10px; padding:15px 0 }
+    .item p { padding-left:0; margin:0 }
+    button svg { width:45px }
+    h2 { font-size:19px }
+    header { padding:18px 6% }
+  }
+  @media (max-width:420px) { label { font-size:14px; padding:9px; align-items:center; gap:5px } }
+</style>
+<main>
+  <section aria-labelledby="question">
+    <div class="kicker">Compare two interactions</div>
+    <h1 id="question">Should the last class stay open?</h1>
+    <p>Which two classes include firing? Try each layout, then open a few classes to compare the details.</p>
+    <fieldset aria-labelledby="question">
+      <label><input type="radio" name="mode" value="one"><span><b>One at a time</b><small>Opening a class closes the previous one.</small></span></label>
+      <label><input type="radio" name="mode" value="many" checked><span><b>Keep open</b><em>Suggested</em><small>Each class opens and closes independently.</small></span></label>
+    </fieldset>
+    <p id="reason" aria-live="polite"></p>
+  </section>
+  <section class="sheet" aria-labelledby="list-title">
+    <header><h2 id="list-title">Weekend pottery</h2><output></output></header>
+    <div class="list">
+      <div class="item">
+        <button type="button" aria-controls="cup" aria-expanded="true">
+          <svg aria-hidden="true" viewBox="0 0 64 64" fill="none">
+            <rect width="64" height="64" fill="#f7e1cd"/><ellipse cx="30" cy="51" rx="19" ry="3" fill="#e8c2a8"/>
+            <path d="M42 24Q60 19 51 35Q49 40 41 39" stroke="#a14a31" stroke-width="5"/>
+            <path d="M13 19H45L43 44Q42 51 29 50T15 44Z" fill="#bd6444"/><ellipse cx="29" cy="19" rx="16" ry="5" fill="#f6bf93"/><ellipse cx="29" cy="19" rx="13" ry="3.4" fill="#7d402c"/>
+            <path d="M14 31Q30 37 44 31M15 36Q30 42 44 36" stroke="#f7d49e" stroke-width="2"/>
+          </svg>
+          <span><strong>Handbuilt mug</strong><small>¥168 · 90 min</small></span>
+        </button>
+        <p id="cup">Make a mug with a handle. Firing and clear glaze are included. Pick up your mug at the studio.</p>
+      </div>
+      <div class="item">
+        <button type="button" aria-controls="bowl" aria-expanded="true">
+          <svg aria-hidden="true" viewBox="0 0 64 64">
+            <rect width="64" height="64" fill="#e0eae2"/><ellipse cx="32" cy="49" rx="19" ry="3" fill="#c7d9ce"/>
+            <rect x="22" y="41" width="20" height="8" rx="3" fill="#215947"/>
+            <path d="M8 23H56Q54 45 32 45T8 23" fill="#428271"/><ellipse cx="32" cy="23" rx="24" ry="7" fill="#a6c7ad"/><ellipse cx="32" cy="23" rx="21" ry="4.5" fill="#30604e"/>
+            <path d="M13 33Q32 41 51 33" fill="none" stroke="#cae4bd" stroke-width="1.7"/>
+          </svg>
+          <span><strong>Wheel-thrown bowl</strong><small>¥198 · 120 min</small></span>
+        </button>
+        <p id="bowl">Learn to center and trim clay. Clay and tools are included. Firing costs an extra ¥30.</p>
+      </div>
+      <div class="item">
+        <button type="button" aria-controls="vase" aria-expanded="false">
+          <svg aria-hidden="true" viewBox="0 0 64 64">
+            <rect width="64" height="64" fill="#e5e8f2"/><ellipse cx="32" cy="53" rx="18" ry="3" fill="#cbd1e2"/>
+            <path d="M24 12H40V20C40 26 50 27 50 38Q49 54 32 53T14 38C14 28 24 26 24 20Z" fill="#536fa1"/>
+            <ellipse cx="32" cy="12" rx="8" ry="2.6" fill="#2c426b"/><path d="M19 31Q31 36 45 31M16 38Q32 44 48 38M21 46Q32 49 43 46" fill="none" stroke="#fbefe0" stroke-width="2"/>
+          </svg>
+          <span><strong>Painted vase</strong><small>¥218 · 90 min</small></span>
+        </button>
+        <p id="vase" hidden>Paint a cobalt pattern on a small vase. The vase and firing are included. Shipping costs extra.</p>
+      </div>
+    </div>
+    <footer>
+      <details><summary>What is this called?</summary><p id="term"></p></details>
+      <button id="reset" type="button">Reset demo</button>
+    </footer>
+  </section>
+</main>
+<script>
+  const buttons = [...document.querySelectorAll('.item button')];
+  const single = () => document.querySelector('[value="one"]').checked;
+  function show(index, visible) {
+    const button = buttons[index];
+    button.setAttribute('aria-expanded', String(visible));
+    document.getElementById(button.getAttribute('aria-controls')).hidden = !visible;
+  }
+  function countOpen() {
+    const count = buttons.filter(b => b.getAttribute('aria-expanded') === 'true').length;
+    document.querySelector('output').textContent = count + ' open';
+  }
+  function toggle(index) {
+    const opening = buttons[index].getAttribute('aria-expanded') === 'false';
+    if (single() && opening) buttons.forEach((_, i) => show(i, false));
+    show(index, opening);
+    countOpen();
+  }
+  function compare() {
+    buttons.forEach((_, i) => show(i, false));
+    toggle(0);
+    toggle(1);
+    document.getElementById('reason').textContent = single()
+      ? 'The list stays short, but comparing fees takes a few extra taps.'
+      : 'You can compare fees at a glance. Each open description makes the list longer.';
+    document.getElementById('term').textContent = single()
+      ? 'An accordion in single expansion mode allows at most one open panel.'
+      : 'Independent collapsible panels let you open or close any class without changing the others.';
+  }
+  buttons.forEach((b, i) => b.onclick = () => toggle(i));
+  document.querySelector('fieldset').onchange = compare;
+  document.getElementById('reset').onclick = compare;
+  compare();
+</script>
+</html>
