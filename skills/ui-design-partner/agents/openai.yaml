@@ -1,6 +1,6 @@
 interface:
   display_name: "UI Design Partner"
-  short_description: "Name the UI effect you can picture and check how it behaves."
+  short_description: "Name web effects, refine designs and review the rendered UI."
   default_prompt: "Use $ui-design-partner to help me name a web interaction I can picture. Check the effect index, then confirm what it looks like before changing any code."
 
 policy:

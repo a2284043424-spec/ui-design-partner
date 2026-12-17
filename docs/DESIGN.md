@@ -4,6 +4,12 @@ A person can know exactly what they want to see and still lack the vocabulary to
 
 The skill covers desktop and mobile web interfaces. You can call it explicitly with `$ui-design-partner` or let a compatible host select it.
 
+## Continue in one project
+
+After the first project UI task, the agent offers to add a [project rule](../skills/ui-design-partner/references/project.md). Only an affirmative reply to that offer or a direct request authorizes the setup. The rule applies to web UI work in that project, including short follow-ups and new pages. Unrelated tasks such as a database query are outside its scope.
+
+Keep the target, confirmed behavior, constraints and stage of work. If the person asks for a dimmer spotlight while viewing a preview, adjust only that sample. A request to change a product card on the actual page can authorize the same refinement there. A new page takes its conventions from the project and its scope from the new request.
+
 ## Identify an effect
 
 1. Start with whatever the person can give you. A phrase, a metaphor, or a moment in a recording may be enough.
@@ -26,6 +32,8 @@ These starting points can overlap. If someone wants one feature from a screensho
 
 Investigate facts in the project. Ask about choices that change the result. Give a recommendation and a reason when the person wants judgment. Explain the chosen term briefly after the choice.
 
+The built-in [art direction guide](../skills/ui-design-partner/references/art-direction.md) grounds visual decisions in the task. A dashboard may need aligned numbers, a portfolio a distinctive lead image, and an AI tool a stable reading position while output streams in. Follow project conventions and supplied references. When direction is both open and consequential, compare two rendered approaches with identical content and recommend one. Honor delegated choices.
+
 ## What the answer authorizes
 
 | Reply or request | Meaning |
@@ -40,7 +48,7 @@ Investigate facts in the project. Ask about choices that change the result. Give
 
 Use words for simple distinctions, stills for visual differences, and a working local preview for motion and behavior. Hold the content, viewport, and unrelated styles constant. Explain the trade-off when a decision is needed.
 
-For a scoped change, summarize the target, preserved behavior, and acceptance check. Confirm any remaining decisions, then test the actual page at the intended sizes. State what was verified and what was only simulated.
+For a scoped change, summarize the target, preserved behavior, and acceptance check. Refine details within that boundary. Discuss changes to the agreed behavior, wider scope or overall direction first. Inspect desktop and mobile renders of the actual page, exercise the task, correct issues and inspect again. Show matched before and after views for a major redesign. Distinguish observed results, simulations and gaps.
 
 For example, students comparing classes might need prices and duration visible at all times. The description can expand independently. On a phone, open two classes, close one, and confirm that the other remains open. Check the existing registration path separately. The [offline sample](../skills/ui-design-partner/assets/compare.html) illustrates the panel behavior.
 

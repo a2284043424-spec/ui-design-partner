@@ -1,6 +1,6 @@
 ---
 name: ui-design-partner
-description: Identify web UI effects from everyday language, metaphors, screenshots, or recordings. Use when someone can picture an interaction but cannot name it, asks "what is this effect called?", wants the same behavior on their site, or needs help designing a new or existing desktop or mobile web page. Match the behavior, confirm the intended result, and implement within the requested scope.
+description: Identify web interactions people can picture but cannot name from everyday descriptions, metaphors, screenshots, or recordings. Use for desktop and mobile web UI design, visual review, implementation and follow-ups like "a little smaller" or "do that on the other pages." Skip unrelated work and backend-only tasks.
 ---
 
 # UI Design Partner
@@ -9,6 +9,8 @@ Start with the picture the person has in mind. They supply observations. You sup
 
 ## 1. Choose the right starting point
 
+- **Project setup.** For a request to enable or disable project use, or a reply to the setup invitation, follow [Project setup](references/project.md). A reply about setup alone changes only that setting.
+- **Follow-up.** Recover the relevant target, agreed behavior, constraints, stage and requested change. Carry forward everything else. A tweak to a preview stays in that preview. Apply a clear local edit to work already underway on the page. If “softer” could refer to either shadow or motion, ask only which. For a correction, take reliable clues back to section 2. Carry project conventions onto a new page and scope it to the current request. If a new session lacks a clear referent, check the project before asking. Leave the workflow for unrelated work.
 - **They have an effect in mind.** Start with identification in section 2, even if they also describe a style or mood. A few words can be enough. You can identify an effect without a project, URL, or screenshot.
 - **They want design advice.** If they describe a problem, ask for ideas, or want to start from scratch, use section 3.
 - **They requested a specific edit.** If the object, behavior, and permission to edit are clear, check the relevant terminology and proceed to section 5.
@@ -35,7 +37,7 @@ If they say “Actually only the bright patch moves,” keep the pointer trigger
 - **New page.** Establish who uses it, their most important task, the information they need, and what success looks like. Sketch the shortest complete flow before discussing style. Ask only for missing decisions that change the structure.
 - **Reference design.** Inspect the reference. Separate the feature the person likes, what must stay in their current design, and what can transfer. If the reference is unavailable, explain what remains uncertain and request the smallest useful substitute.
 
-Check the project's design documents, components, tokens, and permitted preferences. Project conventions take priority over general personal preferences. Keep explicitly requested exceptions local.
+Check project conventions, components and tokens alongside the supplied references and permitted preferences. Project conventions take priority over general personal preferences. Keep explicit exceptions local. For design or review, read [Art direction and visual review](references/art-direction.md). Choose composition, density and motion for this product and task. If the visual direction is still open and materially changes the result, show two rendered alternatives as in section 4 and recommend one. Make the choice directly when delegated.
 
 Read the relevant guide when diagnosing a problem or preparing to implement a match.
 
@@ -52,7 +54,7 @@ For “this list feels cramped,” ask what people need to compare at a glance. 
 
 ## 4. Show the difference when it helps
 
-Use words for a clear distinction, same-size stills for appearance, and a small interactive HTML preview for timing, behavior, or an unresolved visual difference. When comparing, use two options, at most three. Hold copy, data, viewport, and unrelated styles constant.
+Use words for a clear distinction and a small interactive HTML preview for timing or behavior. Compare two or three candidates when identifying an effect. For a choice of visual direction, show two same-size renderings or working samples with realistic copy. Hold data, viewport and unrelated styles constant. Explain what draws the eye first and which option serves the task. Review the preview itself as in section 5 before sharing.
 
 For identification, replay the same gesture as in the [pointer demo](assets/identify.html). Ask “Which looks closest? What happens differently?” Allow combinations and corrections. Reserve recommendations about suitability for design advice.
 
@@ -69,9 +71,11 @@ When a discussion leads to implementation, summarize the agreement using the [de
 | “Pick one for me” | Choose and explain. Delegation of the choice alone ends at the proposal. |
 | “Apply that change” or “You decide the list layout and go ahead” | Implement and verify the authorized scope without another approval round. |
 
-If implementation still needs authorization, state the proposed boundary and wait. Locate the actual page and component. Reuse existing patterns and tokens. If constraints would change the agreed behavior or require a wider edit, explain the impact and resolve only that new decision.
+If implementation still needs authorization, state the proposed boundary and wait. Even for a direct edit, read [Art direction and visual review](references/art-direction.md), locate the real page and component, and inspect the baseline. Reuse project patterns and tokens. Refine visual details within the approved scope. If a change would alter settled behavior, the visual direction or a wider area, explain the impact and resolve only that new decision first.
 
-Repeat the original task on the changed page. Check the target desktop and mobile widths, realistic long content, keyboard, and touch. Exercise loading, errors, recovery, and reduced motion where relevant. Verify preserved behavior too. Run pertinent project checks. Report what passed, what remains untested, and which results came only from a demo.
+**Inspect the rendered result before delivery.** Open the changed page or requested preview. Follow the [visual review steps](references/art-direction.md) on desktop and phone layouts, replay the task and check preserved behavior. Fix in-scope issues and inspect again. Exercise long content, keyboard, touch, loading, errors, recovery and reduced motion as relevant. Run pertinent project checks. Report observations, corrections and limitations. Include matched before and after views for major redesigns. Distinguish demo results from project tests. State which visuals remain unverified if you cannot see them.
+
+After the first actual project UI task, follow [Project setup](references/project.md) to decide whether to offer ongoing use at the end of delivery. Standalone lookups and previews finish without that offer.
 
 ## 6. Keep preferences in scope
 

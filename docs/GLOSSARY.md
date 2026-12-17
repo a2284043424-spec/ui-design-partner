@@ -16,11 +16,19 @@
 
 **Effect confirmation** — Agreement that a description or demonstration matches the target. “Only the highlight moves” settles which part of the card changes.
 
+**Follow-up adjustment** — A change to a design already under discussion. After seeing a spotlight, “smaller and dimmer” refers to the size and brightness of the light.
+
 **Design intent** — The task or feeling a design should support. “Cramped” could mean difficulty scanning a list or discomfort reading a passage.
 
 **Interaction term** — A name for an observable behavior. One target can combine several terms. “Scroll reveal” describes the trigger and “stagger” describes the order.
 
 ## Decisions
+
+**Visual direction** — The choices that shape the overall impression and reading order. The same course catalog might lead with cover photography or align prices and hours for comparison.
+
+**Visual detail** — A refinement within the agreed direction and behavior, such as the softness of a spotlight's edge while the card remains still.
+
+**Visual review** — Inspecting the rendered interface against the task, target effect and constraints, then looking again after corrections.
 
 **Design recommendation** — An option the agent proposes with a reason and a trade-off.
 
@@ -35,6 +43,8 @@
 **Local prototype** — An isolated sample for exploring a small part of the interface. A click in the sample is an experiment.
 
 ## Preferences
+
+**Project opt-in** — Agreement to use UI Design Partner for subsequent web UI work in one project. The current request determines the authority and scope of each edit.
 
 **One-time choice** — A choice for one change, such as lettering for a single poster.
 

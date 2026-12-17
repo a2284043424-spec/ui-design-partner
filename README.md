@@ -9,6 +9,10 @@
 > **You** · “Actually the card stays still. It's the bright spot that follows me.”
 >
 > **Agent** · “That's **spotlight hover**. The card stays in place while a patch of light tracks your pointer and fades on exit.”
+>
+> **You** · “A little smaller. Make it pale amber.”
+>
+> **Agent** · “A smaller amber glow follows the pointer. The card stays still and the light fades when you leave.”
 
 ![The same pointer position produces three different effects on the same illustration. The cards lift, tilt, or light up.](docs/pointer-demo.png)
 
@@ -30,6 +34,24 @@ For manual installation, unzip the [release](https://github.com/a2284043424-spec
 | Your personal projects | `~/.agents/skills/ui-design-partner/` under your home directory |
 
 Check that `SKILL.md` sits directly inside the folder. If Codex doesn't pick it up, restart Codex. The skill includes plain text instructions and two self-contained HTML demos. No build or API key is required to try the demos.
+
+## Keep using it in a project
+
+After your first project UI task, the agent offers to add a short rule. You can also ask directly in the target project.
+
+```text
+$ui-design-partner Enable this skill for future web UI work in this project.
+```
+
+With your consent, the agent adds the [project rule](skills/ui-design-partner/references/project.md) to the project's `AGENTS.md`, preserving existing instructions. Start a new session in that project to load the rule. Each contributor needs the skill available. To opt out, ask the agent to remove the UI Design Partner rule.
+
+Try describing a motion, then send “a little smaller” and “use the same effect on the other pages” as separate turns. The rule tells the agent to consult the skill for each UI turn and skip backend-only tasks. A preview stays a preview until you authorize a project edit. Automatic selection depends on the host.
+
+## What gets a visual review
+
+The [built-in design guide](skills/ui-design-partner/references/art-direction.md) adapts composition, density and motion to the task. A store might lead with product imagery while an operations dashboard keeps comparable values in aligned columns. If a consequential style choice is unresolved, the agent can show two alternatives using the same content. No additional design skill is required.
+
+For UI changes, the agent inspects the rendered page at desktop and phone widths, checks the interaction, fixes issues within scope and looks again. Major redesigns include matching before and after views. If a page cannot be rendered, the agent reports which visuals are still unverified.
 
 ## Try it
 
@@ -66,5 +88,7 @@ Have a better everyday description? Open an issue with the words you used, what 
 ## Credits and license
 
 The interaction vocabulary was inspired by [Caiju Zhineng's introductory front-end effects handbook](https://www.xiaohongshu.com/discovery/item/6a66daf30000000001032f1f). The examples, recognition questions, and demos in this project were written for the skill. The interview format draws on [Matt Pocock's skills](https://github.com/mattpocock/skills).
+
+The original visual guidance draws on [Taste Skill](https://github.com/Leonxlnx/taste-skill) for browser-based review and [Taste Skill Classics](https://github.com/Leonxlnx/taste-skill-classics) for the relationship between layout, motion and visual density.
 
 This project's original materials are available under the [MIT License](LICENSE). Linked works remain with their respective authors.
